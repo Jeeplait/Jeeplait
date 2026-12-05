@@ -17,85 +17,112 @@
 
 ---
 
-### 🧑‍💻 `whoami`
+### 👨‍💻 About me
 
-```js
-const johan = {
-  background: "BUT Réseaux & Télécommunications — Cybersecurity track 🔐",
-  school:     "ENSISA — École Nationale Supérieure d’Ingénieurs Sud-Alsace 🇫🇷",
-  major:      "Computer Science & Networks (1st year engineering)",
-  focus:      ["Network infrastructure", "Cybersecurity", "Linux & sysadmin"],
-};
-```
+<p align="center">
+  Graduated from a <b>BUT Réseaux & Télécommunications</b> (cybersecurity track), I'm now a <b>1st year engineering student at ENSISA</b> in Computer Science & Networks.<br />
+  I love understanding how things work under the hood, from packets on the wire to the systems that run them. 🔍
+</p>
+
+<table align="center">
+  <tr>
+    <th>🎓 Path</th>
+    <th>🎯 Focus</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>ENSISA</b> · Mulhouse<br />
+      <sub>École Nationale Supérieure d'Ingénieurs Sud-Alsace</sub><br />
+      <sub>Computer Science & Networks, 1st year</sub><br /><br />
+      <b>BUT R&T</b> · Cybersecurity track<br />
+      <sub>Réseaux & Télécommunications</sub>
+    </td>
+    <td valign="top">
+      🌐 Network infrastructure<br />
+      🔐 Cybersecurity<br />
+      🐧 Linux & sysadmin
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### ⚡ Tech Stack
 
-**💻 Languages**
+<h4 align="center">💻 Languages</h4>
 
-<p>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="40" height="40" alt="Bash" /><br /><sub><b>Bash</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML" /><br /><sub><b>HTML</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" alt="CSS" /><br /><sub><b>CSS</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" /><br /><sub><b>JavaScript</b></sub></td>
+  </tr>
+</table>
 
-**🌐 Networking**
+<h4 align="center">🌐 Networking</h4>
 
-<p>
-  <img src="https://img.shields.io/badge/Cisco%20IOS-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/GNS3-2E3B4E?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white" />
-  <img src="https://img.shields.io/badge/OPNsense-D94F00?style=for-the-badge&logo=opnsense&logoColor=white" />
-  <img src="https://img.shields.io/badge/VLAN%20·%20OSPF%20·%20BGP-005073?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/VPN%20·%20IPsec%20·%20WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white" />
-  <img src="https://img.shields.io/badge/DNS%20·%20DHCP%20·%20NAT-37474F?style=for-the-badge" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/cisco" width="40" height="40" alt="Cisco IOS" /><br /><sub><b>Cisco IOS</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/wireshark" width="40" height="40" alt="Wireshark" /><br /><sub><b>Wireshark</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/pfsense/212121/ffffff" width="40" height="40" alt="pfSense" /><br /><sub><b>pfSense</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/opnsense" width="40" height="40" alt="OPNsense" /><br /><sub><b>OPNsense</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/wireguard" width="40" height="40" alt="WireGuard" /><br /><sub><b>WireGuard</b></sub></td>
+  </tr>
+</table>
 
-**🔐 Cybersecurity**
+<p align="center"><code>Packet Tracer</code> · <code>GNS3</code> · <code>VLAN</code> · <code>OSPF</code> · <code>BGP</code> · <code>IPsec</code> · <code>DNS</code> · <code>DHCP</code> · <code>NAT</code></p>
 
-<p>
-  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wazuh-3595F6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Hydra%20·%20John-000000?style=for-the-badge" />
-</p>
+<h4 align="center">🔐 Cybersecurity</h4>
 
-**🖥️ Systems & Virtualization**
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/kalilinux" width="40" height="40" alt="Kali Linux" /><br /><sub><b>Kali Linux</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/metasploit" width="40" height="40" alt="Metasploit" /><br /><sub><b>Metasploit</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/burpsuite" width="40" height="40" alt="Burp Suite" /><br /><sub><b>Burp Suite</b></sub></td>
+  </tr>
+</table>
 
-<p>
-  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-  <img src="https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/Active%20Directory-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />
-  <img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" />
-  <img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white" />
-  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
-</p>
+<p align="center"><code>Nmap</code> · <code>Wazuh</code> · <code>Hydra</code> · <code>John the Ripper</code></p>
 
-**🛠️ Tools**
+<h4 align="center">🖥️ Systems & Virtualization</h4>
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" width="40" height="40" alt="Debian" /><br /><sub><b>Debian</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-original.svg" width="40" height="40" alt="Ubuntu" /><br /><sub><b>Ubuntu</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows11/windows11-original.svg" width="40" height="40" alt="Windows Server" /><br /><sub><b>Windows Server</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/proxmox" width="40" height="40" alt="Proxmox" /><br /><sub><b>Proxmox</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/vmware" width="40" height="40" alt="VMware" /><br /><sub><b>VMware</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/virtualbox" width="40" height="40" alt="VirtualBox" /><br /><sub><b>VirtualBox</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" height="40" alt="Docker" /><br /><sub><b>Docker</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" width="40" height="40" alt="Apache" /><br /><sub><b>Apache</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="40" height="40" alt="Nginx" /><br /><sub><b>Nginx</b></sub></td>
+  </tr>
+</table>
+
+<p align="center"><code>Active Directory</code></p>
+
+<h4 align="center">🛠️ Tools</h4>
+
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git" /><br /><sub><b>Git</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/github/000000/ffffff" width="40" height="40" alt="GitHub" /><br /><sub><b>GitHub</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" height="40" alt="VS Code" /><br /><sub><b>VS Code</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/apple/000000/ffffff" width="40" height="40" alt="macOS" /><br /><sub><b>macOS</b></sub></td>
+  </tr>
+</table>
 
 ---
 
 ### 🤝 Let's connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/johan-lebon-5a00712a5/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:johan.lebon@rt-iut.re"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/Jeeplait"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/johan-lebon-5a00712a5/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:johan.lebon@rt-iut.re"><img src="https://cdn.simpleicons.org/gmail" width="40" height="40" alt="Email" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Jeeplait"><img src="https://cdn.simpleicons.org/github/000000/ffffff" width="40" height="40" alt="GitHub" /></a>
 </p>
