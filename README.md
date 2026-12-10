@@ -9,10 +9,8 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Jeeplait&label=Profile%20views&color=00f7ff&style=flat-square" alt="profile views" />
   <img src="https://img.shields.io/badge/📍%20Mulhouse,%20France-203a43?style=flat-square" />
-  <img src="https://img.shields.io/badge/🎓%20ENSISA%20·%201st%20year-2c5364?style=flat-square" />
-  <img src="https://img.shields.io/badge/🔐%20BUT%20R%26T%20·%20Cybersecurity-0f2027?style=flat-square" />
+  <img src="https://img.shields.io/badge/%20ENSISA%20·%201st%20year-2c5364?style=flat-square" />
 </p>
 
 ---
